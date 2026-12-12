@@ -37,7 +37,7 @@ required_links = {
   "Publications" => SiteCheckHelpers.internal_path("/publications/"),
   "Google Scholar" => "https://scholar.google.com/citations?user=d2eWV9wAAAAJ",
   "Contact" => "#contact",
-  "CV" => SiteCheckHelpers.internal_path("/assets/cv/xin-guo-cv-en-20260628.pdf")
+  "CV" => SiteCheckHelpers.internal_path("/assets/cv/xin-guo-cv-en-20261212.pdf")
 }
 
 hero_actions = intro.css(".hero-actions a")
