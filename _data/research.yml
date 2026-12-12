@@ -1,7 +1,25 @@
 - title: Gene & RNA Foundation Models
   description: Learning biological representations with gene and RNA foundation models, and developing sequence-based siRNA design and structure-based RNA design methods.
+  links:
+    - label: Nüwa.RNA
+      url: https://neurips.cc/virtual/2026/poster/155495
+    - label: SOLD
+      url: https://ojs.aaai.org/index.php/AAAI/article/view/37070
+    - label: GOLD
+      url: https://neurips.cc/virtual/2026/poster/153434
+    - label: siRNA Dataset
+      url: https://openreview.net/pdf?id=8ZO59AyyiP
+    - label: FLAG
+      url: https://arxiv.org/abs/2605.18055
+    - label: PAST
+      url: https://www.cell.com/cell-systems/abstract/S2405-4712(26)00268-1
 - title: AI Scientists
   description: Reasoning, tool use, and learning over long-horizon tasks to support scientific discovery and experimental decision-making.
+  links:
+    - label: TRACE-GRPO
+      url: https://aclanthology.org/2026.emnlp-main.1522/
+    - label: Sprint or Delve
+      url: https://www.ijcai.org/proceedings/2026/653
 - title: Autonomous Labs
   description: Connecting molecular design with experiment planning, execution, and measurement in feedback loops that guide the next round of discovery.
 - title: Programmable Therapeutics

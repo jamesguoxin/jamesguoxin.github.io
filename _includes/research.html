@@ -7,6 +7,13 @@
           <article class="research-card">
             <h3>{{ item.title }}</h3>
             <p>{{ item.description }}</p>
+            {% if item.links %}
+              <ul class="research-links" aria-label="Related publications">
+                {% for link in item.links %}
+                  <li><a href="{{ link.url | escape }}">{{ link.label | escape }}</a></li>
+                {% endfor %}
+              </ul>
+            {% endif %}
           </article>
         {% endfor %}
       </div>

@@ -1,9 +1,11 @@
+- date: "2026.12.02"
+  content: '🧬 <a href="https://www.cell.com/cell-systems/abstract/S2405-4712(26)00268-1">PAST</a>, our multimodal single-cell foundation model for histopathology and spatial transcriptomics in cancer, is now published online in <strong>Cell Systems</strong>. <a href="https://github.com/Changchun-Yang/past_sc">Code is available</a>.'
+- date: "2026.12.02"
+  content: '🎉 <strong>Duet: Physics-Inspired Dual-Stream Recurrent Learning for Coupled Pressure-Velocity Fields</strong> has been accepted at <strong>AAAI 2027</strong>. I am a corresponding author. Congrats to all co-authors!'
 - date: "2026.10.21"
   content: '🏅 Honored to be recognized as a <strong>CVPR 2026 Outstanding Reviewer</strong> (<a href="https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf">Top 6.1% among all reviewers</a>). Grateful for the recognition and for the opportunity to contribute to the research community.'
-- date: "2026.10.06"
-  content: '🧬 <a href="https://arxiv.org/abs/2507.06418">PAST</a>, our multimodal single-cell foundation model for histopathology and spatial transcriptomics in cancer, has been accepted in principle by <strong>Cell Systems</strong>. <a href="https://github.com/Changchun-Yang/past_sc">Code is available</a>.'
 - date: "2026.09.25"
-  content: '🎉 Two papers accepted at <strong>NeurIPS 2026</strong>: <a href="https://neurips.cc/virtual/2026/poster/153434">GOLD</a>, on structure-aware RNA inverse folding, as a <strong>Spotlight</strong>; and <a href="https://neurips.cc/virtual/2026/poster/155495">Nüwa.RNA</a>, an RNA foundation model with deep structure infusion.'
+  content: '🎉 Two papers accepted at <strong>NeurIPS 2026</strong>: <a href="https://neurips.cc/virtual/2026/poster/153434">GOLD</a>, on structure-aware RNA inverse folding, as a <strong>Spotlight</strong> (<a href="https://blog.neurips.cc/2026/12/04/reflections-on-the-neurips-2026-main-track-review-process/">~1% of submissions</a>); and <a href="https://neurips.cc/virtual/2026/poster/155495">Nüwa.RNA</a>, an RNA foundation model with deep structure infusion.'
 - date: "2026.08.01"
   content: '🎉 <strong>TRACE-GRPO: Teacher-Refined Advantage Credit Estimation for Long-Horizon Agentic RL</strong> has been accepted at <strong>EMNLP 2026</strong>. Our work uses teacher feedback to improve credit assignment for long-horizon LLM agents. <a href="https://github.com/Lau-Jonathan/TRACE-GRPO">Code is available</a>.'
 - date: "2026.06.13"

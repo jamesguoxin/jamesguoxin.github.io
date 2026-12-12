@@ -689,6 +689,23 @@ a {
     }
 }
 
+.research-card .research-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    margin: auto 0 0;
+    padding: 16px 0 0;
+    list-style: none;
+    font-size: 14px;
+    line-height: 1.5;
+
+    a {
+        font-weight: 700;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+    }
+}
+
 @media(min-width:768px) {
     .research-card h3 {
         min-height: 49px;
