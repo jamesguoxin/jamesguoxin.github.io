@@ -1,3 +1,5 @@
+- date: "2026.12.17"
+  content: '🎉 Two of our papers were accepted at <strong>ICLR 2027</strong>. I am a corresponding author of <a href="https://openreview.net/forum?id=4cITfILl6d">PAIR</a>, which improves long-horizon PDE forecasts, and a co-author of <a href="https://openreview.net/forum?id=otD4wCnFKB">ESFold</a>, which uses experimental signals to predict the structures of protein–RNA complexes.'
 - date: "2026.12.02"
   content: '🧬 <a href="https://www.cell.com/cell-systems/abstract/S2405-4712(26)00268-1">PAST</a>, our multimodal single-cell foundation model for histopathology and spatial transcriptomics in cancer, is now published online in <strong>Cell Systems</strong>. <a href="https://github.com/Changchun-Yang/past_sc">Code is available</a>.'
 - date: "2026.12.02"

@@ -114,6 +114,15 @@
       authors: "Xigui Li, Yuchen Liu, Yinghao Zhang, Feiyang Xiao, Deshu Chen, Ruoxi Jiang, Chao Qu, Limei Han, Xin Guo, Yuan Qi, Yuan Cheng"
       venue: "AAAI 2027"
       me_mark: "corr"
+    - title: "PAIR: Prediction with Additive Intermediate Readouts for Long-Horizon PDE Forecasting"
+      url: "https://openreview.net/forum?id=4cITfILl6d"
+      authors: "Xigui Li, Hongwei Zhang, Ruoxi Jiang, Deshu Chen, Limei Han, Yuan Qi, Xin Guo, Yuan Cheng"
+      venue: "ICLR 2027"
+      me_mark: "corr"
+    - title: "ESFold: Adapting Biomolecular Structure Models with Experimental Signals"
+      url: "https://openreview.net/forum?id=otD4wCnFKB"
+      authors: "Wenkai Xiang, Zhiqiang Cai, Shimian Li, Kaihui Cheng, Xin Guo, Xuyang Liu, Yuan Cheng, Siyu Zhu, Tzuhsiung Yang"
+      venue: "ICLR 2027"
 
 - section: "Reasoning & Agent Learning at SAIS"
   papers:

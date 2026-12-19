@@ -151,7 +151,7 @@ end
 
 publication_data = YAML.load_file(File.join(ROOT, "_data", "publications.yml"))
 expected_publications = publication_data.sum { |group| group.fetch("papers").length }
-abort("Source publication count expected 27, got #{expected_publications}") unless expected_publications == 27
+abort("Source publication count expected 29, got #{expected_publications}") unless expected_publications == 29
 unless publications.css(".publication-item").length == expected_publications
   abort("Complete publication count mismatch")
 end
@@ -183,7 +183,7 @@ expected_complete_code_links.each do |title, expected_href|
 end
 
 news_data = YAML.load_file(File.join(ROOT, "_data", "news.yml"))
-abort("Source news count expected 12, got #{news_data.length}") unless news_data.length == 12
+abort("Source news count expected 13, got #{news_data.length}") unless news_data.length == 13
 abort("Complete news count mismatch") unless news.css(".news-item").length == news_data.length
 
 abort("Activities page lost patents") unless activities.text.include?("EP3201917B1")
